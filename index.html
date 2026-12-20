@@ -4,7 +4,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>BSS Overlay — помощник для Bee Swarm Simulator</title>
 <link rel="icon" href="icons/Focus.png">
-<link rel="stylesheet" href="style.css?v=glass2">
+<link rel="stylesheet" href="style.css?v=lang3">
 <body>
 <svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
 <symbol id="down" viewBox="0 0 24 24"><path d="M12 3v12m-5-5 5 5 5-5M4 16v4h16v-4"/></symbol>
@@ -12,6 +12,11 @@
 </defs></svg>
 <header><div class="wrap"><a class="brand" href="#"><svg><use href="#logo"/></svg>BSS Overlay</a>
 <nav><a href="#features">Возможности</a><a href="#install">Установка</a><a href="#faq">Вопросы</a></nav>
+<div class="languages" role="group" aria-label="Язык">
+<button type="button" lang="en" aria-label="English" aria-pressed="false">ENG</button>
+<button type="button" lang="ru" aria-label="Русский" aria-pressed="true">RU</button>
+<button type="button" lang="uk" aria-label="Українська" aria-pressed="false">UA</button>
+</div>
 <a class="btn small" href="OverlaySetup.exe" download><svg><use href="#down"/></svg>Скачать</a></div></header>
 <main>
 <section class="hero"><div class="wrap">
@@ -22,7 +27,7 @@
 <a class="btn primary" href="OverlaySetup.exe" download><svg><use href="#down"/></svg>Скачать для Windows</a>
 <div class="meta"><svg viewBox="0 0 17 17"><path d="M0 2 7 1v7H0zm8-1 9-1v8H8zM0 9h7v7l-7-1zm8 0h9v8l-9-1z"/></svg>Windows 10 / 11 · x64 <b>·</b> v1.0 <b>·</b> 124 МБ</div>
 </div>
-<div class="scene" role="img" aria-label="Пример интерфейса Liquid Glass. Нет активных токенов. Открыта вкладка Функции с настройками HoneyCounter.">
+<div class="scene" role="img" aria-label="Пример интерфейса. Нет активных токенов. Открыта вкладка Функции с настройками HoneyCounter.">
 <svg class="sun" viewBox="0 0 600 530" aria-hidden="true"><defs>
 <pattern id="cells" width="93.53" height="54" patternUnits="userSpaceOnUse"><path d="M15.59 0h31.18l15.59 27-15.59 27H15.59L0 27Zm46.77 27h31.17" stroke="white" fill="none" stroke-width="2.4" opacity=".36"/></pattern>
 <linearGradient id="gold" x2="0.5" y2="1"><stop stop-color="#ffe990"/><stop offset="1" stop-color="#ffb919"/></linearGradient></defs>
@@ -35,7 +40,7 @@
   <div class="token-foot"><b>⚙  Настройки</b><span>SoVt1lator3000v1.0</span></div>
 </div>
 <div class="studio">
-  <div class="window-head"><b>⬡  BSS Overlay</b><span>Liquid Glass</span>✕</div>
+  <div class="window-head"><b>⬡  BSS Overlay</b>✕</div>
   <div class="tabs"><b>Функции</b><b>Настройки</b><b>Информация</b><b>Цены</b></div>
   <div class="tools">
     <div><b>▸ AutoStarSaw</b><i></i>Автоматически использует шипы</div>
@@ -80,5 +85,237 @@ if (location.hostname.endsWith('.github.io') && repo) {
     link.href = 'https://github.com/' + owner + '/' + repo + '/releases/latest/download/OverlaySetup.exe';
   }
 }
+</script>
+<script>
+(() => {
+  const translations = {
+  "BSS Overlay — помощник для Bee Swarm Simulator": {
+    "en": "BSS Overlay — companion for Bee Swarm Simulator",
+    "uk": "BSS Overlay — помічник для Bee Swarm Simulator"
+  },
+  "Возможности": {
+    "en": "Features",
+    "uk": "Можливості"
+  },
+  "Установка": {
+    "en": "Installation",
+    "uk": "Встановлення"
+  },
+  "Вопросы": {
+    "en": "FAQ",
+    "uk": "Запитання"
+  },
+  "Скачать": {
+    "en": "Download",
+    "uk": "Завантажити"
+  },
+  "Для Bee Swarm Simulator": {
+    "en": "For Bee Swarm Simulator",
+    "uk": "Для Bee Swarm Simulator"
+  },
+  "Токены и мёд": {
+    "en": "Tokens & honey",
+    "uk": "Токени й мед"
+  },
+  "под контролем": {
+    "en": "at a glance",
+    "uk": "під контролем"
+  },
+  "Следи за таймерами токенов, сравнивай сбор мёда и проверяй цены на стикеры прямо поверх игры.": {
+    "en": "Track token timers, compare honey collection rates and check sticker prices while you play.",
+    "uk": "Стеж за таймерами токенів, порівнюй швидкість збору меду й перевіряй ціни на наліпки просто під час гри."
+  },
+  "Скачать для Windows": {
+    "en": "Download for Windows",
+    "uk": "Завантажити для Windows"
+  },
+  "124 МБ": {
+    "en": "124 MB",
+    "uk": "124 МБ"
+  },
+  "Активные токены": {
+    "en": "Active tokens",
+    "uk": "Активні токени"
+  },
+  "Нет активных токенов": {
+    "en": "No active tokens",
+    "uk": "Немає активних токенів"
+  },
+  "⚙  Настройки": {
+    "en": "⚙  Settings",
+    "uk": "⚙  Налаштування"
+  },
+  "Функции": {
+    "en": "Features",
+    "uk": "Функції"
+  },
+  "Настройки": {
+    "en": "Settings",
+    "uk": "Налаштування"
+  },
+  "Информация": {
+    "en": "Info",
+    "uk": "Інформація"
+  },
+  "Цены": {
+    "en": "Prices",
+    "uk": "Ціни"
+  },
+  "Автоматически использует шипы": {
+    "en": "Automatically uses Stingers",
+    "uk": "Автоматично використовує жала"
+  },
+  "Автоматически использует облачко": {
+    "en": "Automatically uses Cloud Vials",
+    "uk": "Автоматично використовує хмаринки"
+  },
+  "Автоматически использует глитер": {
+    "en": "Automatically uses Glitter",
+    "uk": "Автоматично використовує блискітки"
+  },
+  "Рекорд и среднее мёда в секунду за сессию": {
+    "en": "Peak and average honey per second this session",
+    "uk": "Рекорд і середній збір меду за секунду за сесію"
+  },
+  "Минимум мёда/сек:": {
+    "en": "Min. honey/sec:",
+    "uk": "Мінімум меду/с:"
+  },
+  "Клавиша запуска:": {
+    "en": "Start hotkey:",
+    "uk": "Клавіша запуску:"
+  },
+  "Клавиша отмены:": {
+    "en": "Cancel hotkey:",
+    "uk": "Клавіша скасування:"
+  },
+  "Включить": {
+    "en": "Start",
+    "uk": "Увімкнути"
+  },
+  "Просмотр логов": {
+    "en": "View logs",
+    "uk": "Переглянути журнали"
+  },
+  "Что умеет оверлей": {
+    "en": "What the overlay does",
+    "uk": "Що вміє оверлей"
+  },
+  "Таймеры токенов": {
+    "en": "Token timers",
+    "uk": "Таймери токенів"
+  },
+  "Показывает оставшееся время и предупреждает, когда действие токена заканчивается.": {
+    "en": "See how much time is left and get a warning when a token is about to expire.",
+    "uk": "Показує час, що залишився, і попереджає, коли дія токена добігає кінця."
+  },
+  "Считает рекорд и средний сбор мёда в секунду. Сессии можно сравнить по графикам и выгрузить в CSV или JSON.": {
+    "en": "Track peak and average honey per second. Compare sessions using charts and export data as CSV or JSON.",
+    "uk": "Обчислює рекорд і середній збір меду за секунду. Порівнюй сесії за графіками та експортуй дані у CSV або JSON."
+  },
+  "Цены на стикеры": {
+    "en": "Sticker prices",
+    "uk": "Ціни на наліпки"
+  },
+  "Ищи стикеры по названию в локальной базе. Обновляй цены из файла или через буфер обмена.": {
+    "en": "Search the local database by sticker name. Update prices from a file or paste them from the clipboard.",
+    "uk": "Шукай наліпки за назвою в локальній базі. Оновлюй ціни з файлу або через буфер обміну."
+  },
+  "Как установить": {
+    "en": "How to install",
+    "uk": "Як встановити"
+  },
+  "Скачай": {
+    "en": "Download",
+    "uk": "Завантаж"
+  },
+  "и открой его.": {
+    "en": "and open it.",
+    "uk": "і відкрий його."
+  },
+  "Выбери язык и папку. Отметь создание ярлыка на рабочем столе.": {
+    "en": "Choose a language and installation folder. Select the option to create a desktop shortcut.",
+    "uk": "Вибери мову й папку для встановлення. Познач створення ярлика на робочому столі."
+  },
+  "Запусти BSS Overlay и открой Bee Swarm Simulator. В настройках выбери нужные токены.": {
+    "en": "Launch BSS Overlay and open Bee Swarm Simulator. Choose which tokens to track in Settings.",
+    "uk": "Запусти BSS Overlay і відкрий Bee Swarm Simulator. У налаштуваннях вибери потрібні токени."
+  },
+  "Частые вопросы": {
+    "en": "Frequently asked questions",
+    "uk": "Поширені запитання"
+  },
+  "Нужно ли устанавливать Python?": {
+    "en": "Do I need to install Python?",
+    "uk": "Чи потрібно встановлювати Python?"
+  },
+  "Нет, все библиотеки, модели распознавания и иконки входят в установщик.": {
+    "en": "No. The installer includes all libraries, recognition models and icons.",
+    "uk": "Ні, усі бібліотеки, моделі розпізнавання та іконки входять до інсталятора."
+  },
+  "Как запустить счётчик мёда?": {
+    "en": "How do I start HoneyCounter?",
+    "uk": "Як запустити лічильник меду?"
+  },
+  "Открой «Настройки» → «Функции» → HoneyCounter и нажми «Включить». Оставь показатель мёда в секунду видимым на основном экране. Пропущенные значения не засчитываются как нули.": {
+    "en": "Open Settings → Features → HoneyCounter and click Start. Keep the honey per second rate visible on your main screen. Missed readings are skipped.",
+    "uk": "Відкрий «Налаштування» → «Функції» → HoneyCounter і натисни «Увімкнути». Залиш показник меду за секунду видимим на основному екрані. Пропущені значення не враховуються як нулі."
+  },
+  "Где хранятся данные?": {
+    "en": "Where is my data stored?",
+    "uk": "Де зберігаються дані?"
+  },
+  "Настройки, журнал HoneyCounter и кэш цен сохраняются рядом с Overlay.exe. Чтобы перенести историю на другой компьютер, скопируй файл honey_sessions.jsonl.": {
+    "en": "Settings, HoneyCounter logs and cached prices are stored next to Overlay.exe. To transfer your history to another computer, copy honey_sessions.jsonl.",
+    "uk": "Налаштування, журнал HoneyCounter і кеш цін зберігаються поруч із Overlay.exe. Щоб перенести історію на інший комп’ютер, скопіюй файл honey_sessions.jsonl."
+  },
+  "Как закрыть оверлей?": {
+    "en": "How do I close the overlay?",
+    "uk": "Як закрити оверлей?"
+  },
+  "Нажми правой кнопкой мыши на окно токенов. Удалить программу можно через «Установленные приложения» Windows.": {
+    "en": "Right-click the token window. To uninstall the app, open Installed apps in Windows Settings.",
+    "uk": "Натисни правою кнопкою миші на вікно токенів. Видалити програму можна через «Інстальовані програми» в налаштуваннях Windows."
+  },
+  "Наверх ↑": {
+    "en": "Back to top ↑",
+    "uk": "Нагору ↑"
+  }
+};
+  const buttons = document.querySelectorAll('.languages button');
+  const scene = document.querySelector('.scene');
+  const descriptions = {
+    ru: scene.getAttribute('aria-label'),
+    en: 'Preview with no active tokens and the Features tab open to HoneyCounter settings.',
+    uk: 'Приклад інтерфейсу без активних токенів. Відкрито вкладку «Функції» з налаштуваннями HoneyCounter.'
+  };
+  const labels = {ru:'Язык', en:'Language', uk:'Мова'};
+  const texts = [];
+  const walker = document.createTreeWalker(document.documentElement, NodeFilter.SHOW_TEXT);
+  while (walker.nextNode()) {
+    const node = walker.currentNode;
+    const ru = node.data.trim();
+    if (Object.hasOwn(translations, ru)) texts.push({node, ru, original:node.data});
+  }
+  function selectLanguage(lang) {
+    document.documentElement.lang = lang;
+    for (const {node, ru, original} of texts) {
+      node.data = original.replace(ru, translations[ru][lang] ?? ru);
+    }
+    scene.setAttribute('aria-label', descriptions[lang]);
+    document.querySelector('.languages').setAttribute('aria-label', labels[lang]);
+    for (const button of buttons) button.setAttribute('aria-pressed', button.lang === lang);
+  }
+  let language = 'ru';
+  try {
+    const saved = localStorage.getItem('bss-overlay.language');
+    if (Object.hasOwn(labels, saved)) language = saved;
+  } catch {}
+  selectLanguage(language);
+  for (const button of buttons) button.addEventListener('click', () => {
+    selectLanguage(button.lang);
+    try { localStorage.setItem('bss-overlay.language', button.lang); } catch {}
+  });
+})();
 </script>
 </body></html>
