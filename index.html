@@ -4,7 +4,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>BSS Overlay — помощник для Bee Swarm Simulator</title>
 <link rel="icon" href="icons/Focus.png">
-<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="style.css?v=glass2">
 <body>
 <svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
 <symbol id="down" viewBox="0 0 24 24"><path d="M12 3v12m-5-5 5 5 5-5M4 16v4h16v-4"/></symbol>
@@ -17,30 +17,39 @@
 <section class="hero"><div class="wrap">
 <div class="intro">
 <div class="badge"><i></i>Для Bee Swarm Simulator</div>
-<h1>Баффы и мёд<br><span>под контролем<svg viewBox="0 0 460 20" preserveAspectRatio="none"><path fill="#ffbd17" d="M1 14Q165 -9 455 9L459 16Q220 7 6 20Z"/></svg></span></h1>
-<p>Следи за таймерами баффов, сравнивай сбор мёда и проверяй цены на стикеры прямо поверх игры.</p>
+<h1>Токены и мёд<br><span>под контролем<svg viewBox="0 0 460 20" preserveAspectRatio="none"><path fill="#ffbd17" d="M1 14Q165 -9 455 9L459 16Q220 7 6 20Z"/></svg></span></h1>
+<p>Следи за таймерами токенов, сравнивай сбор мёда и проверяй цены на стикеры прямо поверх игры.</p>
 <a class="btn primary" href="OverlaySetup.exe" download><svg><use href="#down"/></svg>Скачать для Windows</a>
 <div class="meta"><svg viewBox="0 0 17 17"><path d="M0 2 7 1v7H0zm8-1 9-1v8H8zM0 9h7v7l-7-1zm8 0h9v8l-9-1z"/></svg>Windows 10 / 11 · x64 <b>·</b> v1.0 <b>·</b> 124 МБ</div>
 </div>
-<div class="scene" aria-label="Пример данных HoneyCounter и таймеров баффов">
+<div class="scene" role="img" aria-label="Пример интерфейса Liquid Glass. Нет активных токенов. Открыта вкладка Функции с настройками HoneyCounter.">
 <svg class="sun" viewBox="0 0 600 530" aria-hidden="true"><defs>
 <pattern id="cells" width="93.53" height="54" patternUnits="userSpaceOnUse"><path d="M15.59 0h31.18l15.59 27-15.59 27H15.59L0 27Zm46.77 27h31.17" stroke="white" fill="none" stroke-width="2.4" opacity=".36"/></pattern>
 <linearGradient id="gold" x2="0.5" y2="1"><stop stop-color="#ffe990"/><stop offset="1" stop-color="#ffb919"/></linearGradient></defs>
 <circle cx="301" cy="266" r="241" fill="url(#gold)"/><circle cx="301" cy="266" r="241" fill="url(#cells)"/>
 <path d="M-5 170C-26 71 123 67 106 26S37 68 180 53 302 12 407 52M468 479Q573 501 602 398" fill="none" stroke="#302816" stroke-width="2.5" stroke-dasharray="6 10" stroke-linecap="round"/>
 <path fill="#ffae00" d="M27 365q0 23 19 24-19 0-19 24 0-24-19-24 19 0 19-24M541 198q0 18 15 19-15 0-15 19 0-19-15-19 15 0 15-19"/></svg>
-<div class="panel chart">
-<div class="title"><svg viewBox="0 0 26 26"><path d="M3 17 10 10l5 4 8-10m-7 0h7v7M3 22h20"/></svg>HoneyCounter<small><i></i>Сбор идёт</small></div>
-<div class="stats"><div>Рекорд / сек<strong>173 580</strong></div><div>Среднее / сек<strong>60 354</strong></div></div>
-<svg class="plot" viewBox="0 0 400 128" preserveAspectRatio="none"><defs><linearGradient id="shade" x2="0" y2="1"><stop stop-color="#ffc62e" stop-opacity=".45"/><stop offset="1" stop-color="#ffc62e" stop-opacity=".01"/></linearGradient><path id="line" d="M0 118 16 110 28 113 43 90 55 95 69 83 82 90 99 54 112 72 125 64 136 78 149 73 162 47 176 57 189 14 205 44 217 40 229 66 242 52 255 58 272 29 288 46 299 39 320 62 337 56 356 77 371 57 389 68 400 48"/></defs>
-<path d="M0 15H400M0 50H400M0 85H400M0 120H400" stroke="#39404b" stroke-dasharray="4 5"/>
-<use href="#line" fill="url(#shade)" style="display:none"/><path d="M0 118 16 110 28 113 43 90 55 95 69 83 82 90 99 54 112 72 125 64 136 78 149 73 162 47 176 57 189 14 205 44 217 40 229 66 242 52 255 58 272 29 288 46 299 39 320 62 337 56 356 77 371 57 389 68 400 48V128H0Z" fill="url(#shade)"/>
-<use href="#line" fill="none" stroke="#ffca38" stroke-width="3.5" stroke-linejoin="round"/><circle cx="189" cy="14" r="5" stroke="#ffcc43" stroke-width="3" fill="#222"/></svg>
-<div class="axis">0:00　　　 0:30　　　 1:00</div></div>
-<div class="panel buffs"><div class="title">Активные баффы <em>3</em></div>
-<div><img src="icons/Precision.png" alt="">Precision <b>18.4s</b></div>
-<div><img src="icons/Haste.png" alt="">Haste <b>12.7s</b></div>
-<div><img src="icons/Focus.png" alt="">Focus <b>8.2s</b></div></div>
+<div class="tokens">
+  <div class="token-head">Активные токены <span>0</span></div>
+  <div class="empty">Нет активных токенов</div>
+  <div class="token-foot"><b>⚙  Настройки</b><span>SoVt1lator3000v1.0</span></div>
+</div>
+<div class="studio">
+  <div class="window-head"><b>⬡  BSS Overlay</b><span>Liquid Glass</span>✕</div>
+  <div class="tabs"><b>Функции</b><b>Настройки</b><b>Информация</b><b>Цены</b></div>
+  <div class="tools">
+    <div><b>▸ AutoStarSaw</b><i></i>Автоматически использует шипы</div>
+    <div><b>▸ AutoCloudVial</b><i></i>Автоматически использует облачко</div>
+    <div><b>▸ AutoGlitter</b><i></i>Автоматически использует глитер</div>
+    <b>↗  HoneyCounter</b>Рекорд и среднее мёда в секунду за сессию
+    <div class="counter">
+      <span>Минимум мёда/сек:</span><span>0.0</span>
+      <span>Клавиша запуска:</span><span></span>
+      <span>Клавиша отмены:</span><span></span>
+      <div><b>Включить</b><b>Просмотр логов</b></div>
+    </div>
+  </div>
+</div>
 <svg class="bee" viewBox="0 0 170 150" aria-hidden="true"><g transform="rotate(13 85 75)" stroke="#211d18" stroke-width="5" stroke-linejoin="round" stroke-linecap="round">
 <path fill="#fff" d="M83 56C19 1 98-16 96 51 115-13 182 26 101 65Z"/>
 <path fill="#211d18" d="m136 70 26 6-23 15z"/>
@@ -51,17 +60,17 @@
 </div></div></section>
 <section class="wrap block" id="features"><h2>Что умеет оверлей</h2>
 <div class="cards">
-<article><div class="icons"><img src="icons/PrecisionMark.png" alt=""><img src="icons/Focus.png" alt=""><img src="icons/Haste.png" alt=""></div><h3>Таймеры баффов</h3><p>Показывает оставшееся время и предупреждает миганием, когда бафф заканчивается.</p></article>
+<article><div class="icons"><img src="icons/PrecisionMark.png" alt=""><img src="icons/Focus.png" alt=""><img src="icons/Haste.png" alt=""></div><h3>Таймеры токенов</h3><p>Показывает оставшееся время и предупреждает, когда действие токена заканчивается.</p></article>
 <article><div class="icons bars"><i></i><i></i><i></i><i></i><i></i></div><h3>HoneyCounter</h3><p>Считает рекорд и средний сбор мёда в секунду. Сессии можно сравнить по графикам и выгрузить в CSV или JSON.</p></article>
 <article><div class="icons tag"><svg viewBox="0 0 48 48"><path d="M4 9Q4 5 8 5H25L45 25 25 45 4 24Z" fill="#ffd45c" stroke="#28231b" stroke-width="3" stroke-linejoin="round"/><circle cx="15" cy="16" r="4"/></svg></div><h3>Цены на стикеры</h3><p>Ищи стикеры по названию в локальной базе. Обновляй цены из файла или через буфер обмена.</p></article>
 </div></section>
 <section id="install" class="wrap block"><h2>Как установить</h2>
-<ol><li><span>Скачай <a download href="OverlaySetup.exe">OverlaySetup.exe</a> и открой его.</span></li><li>Выбери язык и папку. Отметь создание ярлыка на рабочем столе.</li><li>Запусти BSS Overlay и открой Bee Swarm Simulator. В настройках выбери нужные баффы.</li></ol></section>
+<ol><li><span>Скачай <a download href="OverlaySetup.exe">OverlaySetup.exe</a> и открой его.</span></li><li>Выбери язык и папку. Отметь создание ярлыка на рабочем столе.</li><li>Запусти BSS Overlay и открой Bee Swarm Simulator. В настройках выбери нужные токены.</li></ol></section>
 <section id="faq" class="wrap block"><h2>Частые вопросы</h2>
 <details><summary>Нужно ли устанавливать Python?</summary><p>Нет, все библиотеки, модели распознавания и иконки входят в установщик.</p></details>
 <details><summary>Как запустить счётчик мёда?</summary><p>Открой «Настройки» → «Функции» → HoneyCounter и нажми «Включить». Оставь показатель мёда в секунду видимым на основном экране. Пропущенные значения не засчитываются как нули.</p></details>
 <details><summary>Где хранятся данные?</summary><p>Настройки, журнал HoneyCounter и кэш цен сохраняются рядом с Overlay.exe. Чтобы перенести историю на другой компьютер, скопируй файл honey_sessions.jsonl.</p></details>
-<details><summary>Как закрыть оверлей?</summary><p>Нажми правой кнопкой мыши на окно баффов. Удалить программу можно через «Установленные приложения» Windows.</p></details></section>
+<details><summary>Как закрыть оверлей?</summary><p>Нажми правой кнопкой мыши на окно токенов. Удалить программу можно через «Установленные приложения» Windows.</p></details></section>
 </main><footer class="wrap"><strong>BSS Overlay · v1.0</strong><a href="#">Наверх ↑</a></footer>
 <script>
 const owner = location.hostname.split('.')[0];
