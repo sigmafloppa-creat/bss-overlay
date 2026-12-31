@@ -4,7 +4,7 @@ features:'Возможности|Features|Можливості',
 install:'Установка|Installation|Встановлення',
 get:'Скачать|Download|Завантажити',
 windows:'Скачать для Windows|Download for Windows|Завантажити для Windows',
-size:'128 МБ|128 MB|128 МБ',
+size:'130 МБ|130 MB|130 МБ',
 lead:'Следи за бафами и сбором мёда в реальном времени. Подробно разбирай каждый буст и проверяй цены на стикеры во встроенном BSS Value List.|Track buffs and honey as you play. Review each boost in detail and check sticker prices in the built-in BSS Value List.|Стеж за бафами та збором меду в реальному часі. Докладно аналізуй кожен буст і перевіряй ціни на стікери у вбудованому BSS Value List.',
 prefs:'Настройки|Settings|Налаштування',
 heading:'Что умеет оверлей|Overlay features|Що вміє оверлей',
@@ -14,8 +14,9 @@ analytics:'Смотри, какие бафы работали на пике сб
 priceTitle:'Цены на стикеры|Sticker values|Ціни на стікери',
 pricesBody:'Ищи стикеры по названию прямо в игре. Справочник BSS Value List работает офлайн и обновляется через GitHub.|Find stickers by name in game. BSS Value List works offline and gets updates from GitHub.|Шукай стікери за назвою прямо у грі. Довідник BSS Value List працює офлайн та оновлюється через GitHub.',
 how:'Как установить|How to install|Як встановити',
-folder:'в отдельную папку.|into a separate folder.|в окрему папку.',
-start:'Запусти файл и нажми «Начать». Устанавливать Python не нужно.|Run the file and click “Начать” (Start). Python is included.|Запусти файл і натисни «Начать» (Почати). Встановлювати Python не потрібно.',
+folder:'и запусти установщик.|and run the installer.|і запусти інсталятор.',
+start:'Выбери язык и папку установки. Если нужен ярлык на рабочем столе, оставь галочку.|Choose a language and installation folder. Leave the desktop shortcut option checked if you want one.|Вибери мову та папку встановлення. Залиш позначку, якщо потрібен ярлик на робочому столі.',
+upgrade:'Переходишь с v1.7? Закрой старый оверлей и запусти установщик из папки с прежними настройками и историей. При первом запуске программа скопирует их автоматически.|Updating from v1.7? Close the old overlay and run the installer from the folder containing your settings and boost history. The app copies them on first launch.|Переходиш із v1.7? Закрий старий оверлей і запусти інсталятор із папки з попередніми налаштуваннями та історією. Програма скопіює їх під час першого запуску.',
 play:'Открой Bee Swarm Simulator и выбери бафы в настройках. F5 скрывает и показывает панель.|Open Bee Swarm Simulator and choose your buffs in Settings. Press F5 to hide or show the panel.|Відкрий Bee Swarm Simulator і вибери бафи в налаштуваннях. F5 приховує та показує панель.',
 top:'Наверх ↑|Back to top ↑|Нагору ↑',
 history:'История бустов|Boost history|Історія бустів',
@@ -38,7 +39,7 @@ no:'Ничего не найдено|No matches|Нічого не знайден
 hint:'Демонстрация меню. Переключатели меняют только этот пример.|Interactive preview. Switches affect this demo only.|Демонстрація меню. Перемикачі змінюють лише цей приклад.',
 hide:'Скрыть панель|Toggle panel|Приховати панель',
 reset:'Перезапуск|Restart|Перезапуск',
-example:'Пример цен из версии 1.7|Sample values from v1.7|Приклад цін із версії 1.7',
+example:'Пример цен из версии 1.7.1|Sample values from v1.7.1|Приклад цін із версії 1.7.1',
 language:'Язык|Language|Мова'
 }
 let lang=0,tab=0
@@ -84,7 +85,7 @@ function render(){
  }else if(tab===1){
   panel.innerHTML='<div class="tool"><strong>'+t('buffs')+'</strong>'+buffs.map((k,i)=>'<div class="pair"><div class="buff" style="margin:0">'+icon(k)+label(k)+'</div>'+toggle(label(k),show[i],i)+'</div>').join('')+'</div>'
  }else if(tab===2){
-  panel.innerHTML='<div class="tool"><strong>SoVt1lator v1.7</strong><p>'+t('hint')+'</p><div class="pair">'+t('hide')+'<b>F5</b></div><div class="pair">'+t('reset')+'<b>F10 · 2s</b></div></div>'
+  panel.innerHTML='<div class="tool"><strong>SoVt1lator v1.7.1</strong><p>'+t('hint')+'</p><div class="pair">'+t('hide')+'<b>F5</b></div><div class="pair">'+t('reset')+'<b>F10 · 2s</b></div></div>'
  }else{
   panel.innerHTML='<input type="search" aria-label="'+t('search')+'" placeholder="'+t('search')+'"><p>'+t('example')+'</p><div id="list"></div>'
   const search=panel.querySelector('input')
@@ -113,7 +114,7 @@ function language(code){
  $('.languages').setAttribute('aria-label',t('language'))
  document.querySelectorAll('.languages button').forEach(b=>b.setAttribute('aria-pressed',b.lang===code))
  $('#sample').setAttribute('aria-label',t('history'))
- $('#history').src='boost'+(lang?'-'+code:'')+'.png'
+ $('#history').src='boost'+(lang?'-'+code:'')+'.png?v=1.7.1'
  for(const id of ['#close','#dismiss'])$(id).setAttribute('aria-label',t('close'))
  render()
 }
